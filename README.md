@@ -24,7 +24,39 @@
 
 ---
 
-## Gameplay & Screenshots
+## Gameplay in Action
+
+### 1. Spells & Hidden Traps
+Cast instant tactical spells and plant face-down Traps on the 3D board to punish opponent moves.
+
+<p align="center">
+  <img src="./assets/demo-spell-trap.gif" alt="Casting Spells and Setting Hidden Traps" width="90%" />
+</p>
+
+### 2. Piece Upgrades
+Permanently enhance individual chess pieces with new movement patterns powered by the custom move engine.
+
+<p align="center">
+  <img src="./assets/demo-upgrade.gif" alt="Upgrading Chess Pieces on the 3D Board" width="90%" />
+</p>
+
+### 3. Arena Events & Secret Picks
+Trigger global Arena events that shift board rules and force hidden simultaneous decisions between both players.
+
+<p align="center">
+  <img src="./assets/demo-arena.gif" alt="Arena Event and Secret Pick Mechanic" width="90%" />
+</p>
+
+### 4. Curses & Disruptions
+Apply targeted Curses to weaken enemy pieces and create comeback windows against stronger chess players.
+
+<p align="center">
+  <img src="./assets/demo-curse.gif" alt="Casting Curses on Opponent Pieces" width="90%" />
+</p>
+
+---
+
+## Screenshots
 
 <table>
   <tr>

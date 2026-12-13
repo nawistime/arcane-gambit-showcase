@@ -26,28 +26,42 @@
 
 ## Gameplay in Action
 
-### 1. Spells & Hidden Traps
-Cast instant tactical spells and plant face-down Traps on the 3D board to punish opponent moves.
+### 1. Spells
+Cast instant tactical spells to reshape board tempo, protect key pieces, or create sudden threats.
 
 <p align="center">
-  <img src="./assets/demo-spell-trap.gif" alt="Casting Spells and Setting Hidden Traps" width="90%" />
+  <img src="./assets/demo-spell.gif" alt="Casting Spells on the 3D Board" width="90%" />
 </p>
 
-### 2. Piece Upgrades
+### 2. Hidden Traps
+Plant face-down Traps directly onto pieces or squares—hidden from the opponent via server-side state masking until triggered.
+
+<p align="center">
+  <img src="./assets/demo-trap.gif" alt="Setting Hidden Traps on the 3D Board" width="90%" />
+</p>
+
+### 3. Chaos Events
+Trigger dramatic, game-bending Chaos cards (such as *Identity Crisis*) that disrupt standard chess assumptions and spark wild comebacks.
+
+<p align="center">
+  <img src="./assets/demo-chaos.gif" alt="Chaos Event - Identity Crisis" width="90%" />
+</p>
+
+### 4. Piece Upgrades
 Permanently enhance individual chess pieces with new movement patterns powered by the custom move engine.
 
 <p align="center">
   <img src="./assets/demo-upgrade.gif" alt="Upgrading Chess Pieces on the 3D Board" width="90%" />
 </p>
 
-### 3. Arena Events & Secret Picks
+### 5. Arena Events & Secret Picks
 Trigger global Arena events that shift board rules and force hidden simultaneous decisions between both players.
 
 <p align="center">
   <img src="./assets/demo-arena.gif" alt="Arena Event and Secret Pick Mechanic" width="90%" />
 </p>
 
-### 4. Curses & Disruptions
+### 6. Curses & Disruptions
 Apply targeted Curses to weaken enemy pieces and create comeback windows against stronger chess players.
 
 <p align="center">

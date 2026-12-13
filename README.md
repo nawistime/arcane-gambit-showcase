@@ -18,28 +18,34 @@
 
 <br />
 
-<img src="./assets/gameplay.png" alt="Arcane Gambit 3D Gameplay" width="100%" />
+<img src="./assets/menu.jpg" alt="Arcane Gambit Main Menu & Card Showcase" width="100%" />
 
 </div>
 
 ---
 
-## Screenshots
+## Gameplay & Screenshots
 
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="./assets/menu.png" alt="Arcane Gambit Main Menu" width="100%" />
+      <img src="./assets/card-play.jpg" alt="Playing Cards & Traps" width="100%" />
       <br />
-      <sub><strong>Main Menu</strong> · Online rooms, local duel, vs AI, interactive tutorial, and achievements</sub>
+      <sub><strong>Card Play & Resource Management</strong> · Play up to 2 cards per turn or discard for energy, with live deck, used pile, and game log</sub>
     </td>
     <td width="50%" align="center">
-      <img src="./assets/card-book.png" alt="Arcane Gambit Card Book" width="100%" />
+      <img src="./assets/tactical-duel.jpg" alt="Mid-Game Tactical Combat" width="100%" />
       <br />
-      <sub><strong>Card Book & Collection</strong> · 53 unique cards and Relics across 9 tactical categories</sub>
+      <sub><strong>Tactical 3D Combat & Traps</strong> · Hidden Trap triggers (<em>Ambush</em>), dynamic move highlights, and attack indicators in real time</sub>
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <img src="./assets/card-book.png" alt="Arcane Gambit Card Book" width="85%" />
+  <br />
+  <sub><strong>Card Book & Collection</strong> · 53 unique cards and Relics across 9 tactical categories</sub>
+</p>
 
 ---
 
@@ -48,9 +54,9 @@
 Each turn combines chess positioning with card-game resource management:
 
 1. **Draw** from a shared 71-card deck (75 cards in Chaos Party mode).
-2. **Gain Energy** and play up to **2 cards per turn**.
+2. **Gain Energy** and play up to **2 cards per turn** (or discard cards to generate extra energy).
 3. **Combine 9 Card Categories:** *Upgrades, Spells, Traps, Fields, Curses, Missions, Arenas, Chaos,* and *Relics*.
-4. **Move a Piece** on a custom 3D chessboard where active upgrades, traps, and field effects dynamically alter legal moves and board rules.
+4. **Move a Piece** on a custom 3D chessboard where active upgrades, hidden traps, and field effects dynamically alter legal moves and board rules.
 
 ---
 

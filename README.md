@@ -18,7 +18,7 @@
 
 <br />
 
-<img src="./assets/menu.jpg" alt="Arcane Gambit Main Menu & Card Showcase" width="100%" />
+<img src="./assets/hero-menu.gif" alt="Arcane Gambit Main Menu & Card Showcase" width="100%" />
 
 </div>
 
